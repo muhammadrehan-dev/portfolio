@@ -27,7 +27,7 @@ export function HeroPanel() {
           viewport={{ once: true }}
           className="text-lg sm:text-2xl md:text-4xl text-white/80 font-medium mb-4 md:mb-8"
         >
-          Web Developer & Cybersecurity Analyst <br />
+          Software Engineer · Full-Stack Developer · Cybersecurity Researcher <br />
           <span className="font-caveat text-4xl text-white/60 block mt-2">based in Karachi, Pakistan.</span>
         </motion.h2>
 
@@ -38,7 +38,7 @@ export function HeroPanel() {
           viewport={{ once: true }}
           className="text-base sm:text-xl max-w-2xl text-white/70 mb-6 md:mb-12"
         >
-          Building clean, performant websites and hunting vulnerabilities.
+          Building software, breaking things (ethically), securing systems, and learning how everything works under the hood.
         </motion.p>
 
         <motion.div
@@ -48,9 +48,9 @@ export function HeroPanel() {
           viewport={{ once: true }}
           className="flex flex-wrap gap-2 md:gap-4 mb-6 md:mb-12"
         >
-          <div className="border border-white/20 px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm">3+ Years Experience</div>
-          <div className="border border-white/20 px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm">10+ Projects Delivered</div>
-          <div className="border border-white/20 px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm">VAPT Certified Skill</div>
+          <div className="border border-white/20 px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm">BS Cybersecurity @ DUET</div>
+          <div className="border border-white/20 px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm">260,000+ Attacks Blocked (SOCPulse)</div>
+          <div className="border border-white/20 px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm">Full-Stack · Mobile · .NET · DevOps</div>
         </motion.div>
 
         <motion.div

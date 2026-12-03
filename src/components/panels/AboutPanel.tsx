@@ -25,9 +25,8 @@ export function AboutPanel() {
           viewport={{ once: true }}
           className="text-base sm:text-xl md:text-2xl text-white/80 mb-8 md:mb-16 max-w-3xl leading-relaxed"
         >
-          Cyber Security student at Dawood University of Engineering and Technology (DUET), Karachi. 
-          Blending web development with a security mindset to build and protect digital products. 
-          Also known in the developer and security community by my alias, <strong className="text-white">CH4 Ezio</strong>.
+          BS Cybersecurity student at Dawood University of Engineering &amp; Technology (DUET), Karachi.
+          From a simple <code className="text-white">index.html</code> to enterprise ERPs, encrypted messaging, .NET desktop systems, Linux VPS infrastructure, and my custom Intrusion Detection System (<strong className="text-white">SOCPulse</strong>) — also known as <strong className="text-white">CH4 Ezio</strong>.
         </motion.p>
 
         <motion.div
@@ -55,29 +54,37 @@ export function AboutPanel() {
           <div className="animate-marquee gap-4 md:gap-8">
             {[
               {
-                title: "Web Development",
-                desc: "WordPress, custom HTML/CSS/JS, React, WooCommerce, clean fast mobile-first builds.",
+                title: "Full-Stack & Enterprise",
+                desc: "Laravel, Next.js, React, Flutter, .NET & WPF — from WordPress roots to production ERPs, SaaS portals, and mobile apps.",
               },
               {
-                title: "Cybersecurity",
-                desc: "VAPT, bug bounty hunting, IDOR exploitation, OS hardening, basic networking.",
+                title: "Cybersecurity & IDS",
+                desc: "Web app security, IDOR & broken access control, bug bounty research, VAPT, and building SOCPulse IDS for Linux VPS.",
               },
               {
-                title: "Tools & Other",
-                desc: "Canva, FTP/hosting management, SEO/Analytics, cPanel, Vercel/Netlify, WhatsApp API integrations.",
+                title: "DevOps & Infrastructure",
+                desc: "Docker, CI/CD pipelines, Linux VPS hardening, Fail2ban, automated 30-day GitHub backups, and log monitoring.",
               },
               {
-                title: "Web Development",
-                desc: "WordPress, custom HTML/CSS/JS, React, WooCommerce, clean fast mobile-first builds.",
+                title: "Beyond Software",
+                desc: "Computer architecture, digital electronics, ESP32 & Raspberry Pi, robotics, agentic AI, astronomy, and chess.",
               },
               {
-                title: "Cybersecurity",
-                desc: "VAPT, bug bounty hunting, IDOR exploitation, OS hardening, basic networking.",
+                title: "Full-Stack & Enterprise",
+                desc: "Laravel, Next.js, React, Flutter, .NET & WPF — from WordPress roots to production ERPs, SaaS portals, and mobile apps.",
               },
               {
-                title: "Tools & Other",
-                desc: "Canva, FTP/hosting management, SEO/Analytics, cPanel, Vercel/Netlify, WhatsApp API integrations.",
-              }
+                title: "Cybersecurity & IDS",
+                desc: "Web app security, IDOR & broken access control, bug bounty research, VAPT, and building SOCPulse IDS for Linux VPS.",
+              },
+              {
+                title: "DevOps & Infrastructure",
+                desc: "Docker, CI/CD pipelines, Linux VPS hardening, Fail2ban, automated 30-day GitHub backups, and log monitoring.",
+              },
+              {
+                title: "Beyond Software",
+                desc: "Computer architecture, digital electronics, ESP32 & Raspberry Pi, robotics, agentic AI, astronomy, and chess.",
+              },
             ].map((item, i) => (
               <div
                 key={i}

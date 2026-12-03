@@ -3,8 +3,6 @@ import { Caveat, Sacramento, Great_Vibes } from "next/font/google";
 import "./globals.css";
 import { PersistentBadge } from "@/components/PersistentBadge";
 import { CustomCursor } from "@/components/CustomCursor";
-import { AnalyticsProvider } from "@/components/AnalyticsProvider";
-import { CookieBanner } from "@/components/CookieBanner";
 import { IosGreetingsSplash } from "@/components/IosGreetingsSplash";
 
 const caveat = Caveat({
@@ -27,25 +25,30 @@ const greatVibes = Great_Vibes({
 export const metadata: Metadata = {
   metadataBase: new URL("https://muhammadrehan-dev.me"),
   title: {
-    default: "Muhammad Rehan (CH4 Ezio) | Web Developer & Cybersecurity Analyst",
+    default: "Muhammad Rehan (CH4 Ezio) | Software Engineer & Cybersecurity Researcher",
     template: "%s | Muhammad Rehan",
   },
   description:
-    "Portfolio of Muhammad Rehan (CH4 Ezio) — Web Developer & Cybersecurity Analyst based in Karachi, Pakistan. Specializing in secure, high-performance web applications, penetration testing, and VAPT.",
+    "Portfolio of Muhammad Rehan (CH4 Ezio) — Software Engineer, Full-Stack Developer, DevOps Enthusiast & Cybersecurity Researcher based in Karachi, Pakistan. Building enterprise ERPs, encrypted messaging, .NET systems, and intrusion detection tools.",
   keywords: [
     "Muhammad Rehan",
     "CH4 Ezio",
     "muhammadrehan-dev",
     "Muhammad Rehan dev",
-    "Web Developer Karachi",
-    "Cybersecurity Analyst Pakistan",
-    "VAPT Analyst",
+    "Software Engineer Karachi",
+    "Cybersecurity Researcher Pakistan",
     "Full Stack Developer Pakistan",
+    "Laravel Developer",
     "Next.js Developer",
     "React Developer",
+    "Flutter Developer",
+    ".NET Developer",
+    "SOCPulse IDS",
+    "DuetClock",
+    "LANvoy",
+    "VAPT Analyst",
     "Penetration Tester Pakistan",
-    "7 Experts PK",
-    "Karachi Web Developer",
+    "DevOps Linux VPS",
   ],
   authors: [{ name: "Muhammad Rehan", url: "https://muhammadrehan-dev.me" }],
   creator: "Muhammad Rehan",
@@ -58,23 +61,23 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://muhammadrehan-dev.me",
     siteName: "Muhammad Rehan | REHAN.DEV",
-    title: "Muhammad Rehan (CH4 Ezio) | Web Developer & Cybersecurity Analyst",
+    title: "Muhammad Rehan (CH4 Ezio) | Software Engineer & Cybersecurity Researcher",
     description:
-      "Web Developer & Cybersecurity Analyst based in Karachi, Pakistan. Delivering secure full-stack applications and professional security assessments.",
+      "Software Engineer, Full-Stack Developer & Cybersecurity Researcher based in Karachi, Pakistan. Building enterprise ERPs, encrypted messaging, and security infrastructure.",
     images: [
       {
         url: "/media/hero-bg.jpg",
         width: 1200,
         height: 630,
-        alt: "Muhammad Rehan - Web Developer & Cybersecurity Analyst",
+        alt: "Muhammad Rehan - Software Engineer & Cybersecurity Researcher",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Muhammad Rehan (CH4 Ezio) | Web Developer & Cybersecurity Analyst",
+    title: "Muhammad Rehan (CH4 Ezio) | Software Engineer & Cybersecurity Researcher",
     description:
-      "Web Developer & Cybersecurity Analyst based in Karachi, Pakistan. Delivering secure, modern web experiences.",
+      "Software Engineer, Full-Stack Developer & Cybersecurity Researcher based in Karachi, Pakistan.",
     images: ["/media/hero-bg.jpg"],
     creator: "@its_rehan_riaz",
   },
@@ -110,64 +113,66 @@ export default function RootLayout({
         className="min-h-full bg-black text-white selection:bg-white selection:text-black overflow-hidden"
         suppressHydrationWarning
       >
-        <AnalyticsProvider>
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@graph": [
-                  {
-                    "@type": "WebSite",
-                    "@id": "https://muhammadrehan-dev.me/#website",
-                    "url": "https://muhammadrehan-dev.me",
-                    "name": "Muhammad Rehan | Web Developer & Cybersecurity Analyst",
-                    "description": "Portfolio of Muhammad Rehan (CH4 Ezio), Web Developer & Cybersecurity Analyst based in Karachi, Pakistan.",
-                    "publisher": {
-                      "@id": "https://muhammadrehan-dev.me/#person",
-                    },
-                    "inLanguage": "en-US",
-                  },
-                  {
-                    "@type": "Person",
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "WebSite",
+                  "@id": "https://muhammadrehan-dev.me/#website",
+                  "url": "https://muhammadrehan-dev.me",
+                  "name": "Muhammad Rehan | Software Engineer & Cybersecurity Researcher",
+                  "description": "Portfolio of Muhammad Rehan (CH4 Ezio), Software Engineer, Full-Stack Developer & Cybersecurity Researcher based in Karachi, Pakistan.",
+                  "publisher": {
                     "@id": "https://muhammadrehan-dev.me/#person",
-                    "name": "Muhammad Rehan",
-                    "alternateName": ["CH4 Ezio", "Rehan Riaz", "muhammadrehan-dev"],
-                    "url": "https://muhammadrehan-dev.me",
-                    "image": "https://muhammadrehan-dev.me/media/hero-bg.jpg",
-                    "jobTitle": "Web Developer & Cybersecurity Analyst",
-                    "description": "Full-stack developer and VAPT security analyst specializing in Next.js, React, Node.js, and web application security.",
-                    "address": {
-                      "@type": "PostalAddress",
-                      "addressLocality": "Karachi",
-                      "addressCountry": "PK",
-                    },
-                    "sameAs": [
-                      "https://github.com/muhammadrehan-dev",
-                      "https://www.linkedin.com/in/muhammad-rehanriaz/",
-                      "https://instagram.com/its.rehan.riaz",
-                      "https://7expertspk.com",
-                    ],
-                    "knowsAbout": [
-                      "Web Development",
-                      "Cybersecurity",
-                      "Vulnerability Assessment and Penetration Testing (VAPT)",
-                      "Next.js",
-                      "React",
-                      "TypeScript",
-                      "Application Security",
-                    ],
                   },
-                ],
-              }),
-            }}
-          />
-          <IosGreetingsSplash />
-          <CustomCursor />
-          <PersistentBadge />
-          {children}
-          <CookieBanner />
-        </AnalyticsProvider>
+                  "inLanguage": "en-US",
+                },
+                {
+                  "@type": "Person",
+                  "@id": "https://muhammadrehan-dev.me/#person",
+                  "name": "Muhammad Rehan",
+                  "alternateName": ["CH4 Ezio", "Rehan Riaz", "muhammadrehan-dev"],
+                  "url": "https://muhammadrehan-dev.me",
+                  "image": "https://muhammadrehan-dev.me/media/hero-bg.jpg",
+                  "jobTitle": "Software Engineer & Cybersecurity Researcher",
+                  "description": "Full-stack developer, DevOps enthusiast, and cybersecurity researcher building enterprise ERPs, encrypted applications, .NET tools, and Linux IDS solutions.",
+                  "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Karachi",
+                    "addressCountry": "PK",
+                  },
+                  "sameAs": [
+                    "https://github.com/muhammadrehan-dev",
+                    "https://www.linkedin.com/in/muhammad-rehanriaz/",
+                    "https://instagram.com/its.rehan.riaz",
+                    "https://7expertspk.com",
+                  ],
+                  "knowsAbout": [
+                    "Software Engineering",
+                    "Full-Stack Development",
+                    "Cybersecurity",
+                    "Intrusion Detection Systems (IDS)",
+                    "Vulnerability Assessment and Penetration Testing (VAPT)",
+                    "DevOps & Linux VPS Administration",
+                    "PHP & Laravel",
+                    "Next.js & React",
+                    "Flutter & Dart",
+                    "C# & .NET",
+                    "Docker & CI/CD",
+                    "Cryptography",
+                  ],
+                },
+              ],
+            }),
+          }}
+        />
+        <IosGreetingsSplash />
+        <CustomCursor />
+        <PersistentBadge />
+        {children}
       </body>
     </html>
   );
